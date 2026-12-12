@@ -17,6 +17,24 @@ export interface DevlogPost {
 // Newest first: the Devlog and home page both read this order.
 export const devlogPosts: DevlogPost[] = [
   {
+    id: "Going-Semi-Independent",
+    date: "December 2026",
+    dateISO: "2026-12-12",
+    title: "Going Semi-Independent",
+    excerpt:
+      "Where things stand with the TNJSF, and what it means for Cohort.",
+    body: [
+      "We have been hard at work still on entering into the TNJSF, but with getting past the school’s rules it looks increasingly likely that we will not be able to successfully apply.",
+      "If we are not, we plan to go fully independent from the school and continue working on Cohort the same as we've been working on it previously.",
+      "As of now, we consider ourselves to be semi-independent and getting ready to go either way.",
+      "On one hand, the biggest problem with going independent right now is the online safety aspect of it, which we will take as seriously as possible.",
+      "On the other hand, the biggest problem with not doing so is working on a much tighter schedule, meaning ‘just getting started’ is simply not a viable option as it will not be counted towards research.",
+      "Essentially, being semi-independent is preventing us from making any significant progress towards conducting research right now.",
+      "On an unrelated sidenote, during the month of December, we plan to make many improvements to Cohort as well as our advertising on Instagram.",
+      "It’s been a while, but we’re slowly getting back into the swing of things now. We hope to see you again soon.",
+    ],
+  },
+  {
     id: "Struggles-With-Testing",
     date: "October 2026",
     dateISO: "2026-10-18",
