@@ -4,10 +4,10 @@ import Base from "../layouts/Base.astro";
 
 <Base
   title="Cohort"
-  description="Cohort is an experimental study app from Project Cognify built to explore whether knowing that friends are studying nearby helps students stay focused."
+  description="Cohort is an experimental study app from Project Cognify built to explore whether studying alongside other students helps them stay focused. Now in testing at cohort.projectcognify.com."
 >
   <h1>Cohort</h1>
-  <p class="label">Our first research prototype</p>
+  <p class="label">Our first research prototype &middot; <a href="https://cohort.projectcognify.com/">cohort.projectcognify.com</a></p>
 
   <div class="prose">
     <h2>Why We Built Cohort</h2>
@@ -25,36 +25,69 @@ import Base from "../layouts/Base.astro";
 
     <h2>How It Works</h2>
     <p>
-      You create or join a study session with three to six friends. Everyone
-      in the session can see who's there and who's marked themselves as
-      currently focusing. That's about it: no points, no streaks, nothing to
-      compete over.
+      Cohort is a place to study alongside other students without it turning
+      into another social media platform. The working version has:
     </p>
+    <ul>
+      <li>
+        <strong>A main study hall</strong> where everyone can study quietly
+        together.
+      </li>
+      <li>
+        <strong>Breakout rooms</strong> for smaller groups of friends.
+      </li>
+      <li>
+        <strong>Personal study timers</strong> so you can track your own
+        sessions.
+      </li>
+      <li>
+        <strong>Short check-ins</strong> after each session, which is also
+        how we learn whether it's helping.
+      </li>
+    </ul>
     <p>
-      It's still changing as we build it, so what's described here may not
-      match what you see if you test the fall version. Whatever we learn
-      between now and then will shape it.
+      There are no points, no streaks, and nothing to compete over. It's
+      still changing as we build it, so what's described here may not match
+      exactly what you see when you try it.
     </p>
 
     <h2>What We're Actually Testing</h2>
     <p>
-      Whether shared presence alone (without chat, without competition)
-      does anything for focus. It might not. If it doesn't move the needle, we
-      want to know that as much as we want to know if it does, because either
-      answer tells us what to build next.
+      Whether shared presence alone (without competition and without turning
+      it into a social feed) does anything for focus. It might not. If it
+      doesn't move the needle, we want to know that as much as we want to
+      know if it does, because either answer tells us what to build next.
+    </p>
+    <p>
+      None of us had formal research training going in, so we reached out
+      for help. A professor kindly answered one of our cold emails, and we're
+      now working with him to turn Cohort's testing into a properly
+      structured study instead of just asking people whether they liked it.
     </p>
 
     <h2>Current Status</h2>
     <p>
-      Cohort is in active development. This fall we're inviting volunteer
-      high school students to try it during the exam period, and we'll be
-      watching how people actually use it against what we expected going in.
-      Whatever we find, supportive or not, we'll write up on this site.
+      After months of building, we have a working version, and the three of
+      us (Jonathan, Jeremy, and Ryan) are testing it on our own studying
+      first to catch bugs.
+    </p>
+    <p>
+      Next is a larger test with students at our school. Before we can run
+      it, we need approval from the principal, and we're hoping to have a
+      teacher as Cohort's official advisor. Once that's in place, we'll
+      advertise for testers and reach out to people who took our survey. We're
+      aiming for somewhere between 30 and 100 students. Access is
+      invite-only during testing so we can keep the study controlled.
+    </p>
+    <p>
+      Whatever we find, supportive or not, we'll write up on this site. You
+      can follow along in the <a href="/devlog">devlog</a>, and if you'd like
+      to be a tester, <a href="/contact">get in touch</a>.
     </p>
 
     <p class="links">
+      <a href="https://cohort.projectcognify.com/">Open Cohort &rarr;</a>
       <span class="muted">GitHub: Coming soon</span>
-      <span class="muted">Live Prototype: Coming soon</span>
     </p>
   </div>
 </Base>
