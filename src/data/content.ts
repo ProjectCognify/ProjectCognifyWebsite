@@ -17,6 +17,59 @@ export interface DevlogPost {
 // Newest first: the Devlog and home page both read this order.
 export const devlogPosts: DevlogPost[] = [
   {
+    id: "Filming-Our-Videos",
+    date: "December 2026",
+    dateISO: "2026-12-26",
+    title: "Becoming a Social Media Sensation",
+    excerpt:
+      "Filming videos for Cohort and Cognify",
+    body: [
+      "Building on what has been said previously, we have been increasing our general focus on our advertising and bringing more eyes to our progress. ",
+      "After organizing an interview with a software engineer who has worked on other projects, similarly to Cohort, we were able to gather multiple takeaways that we could implicate towards our mission, with one of the major suggestions being the art of content creation and video-based advertisements.",
+      "So far, we have spent the majority of our time planning, scripting, and filming the beginnings of our first couple of video ideas, which are meant to show off some of the features that Cohort has to offer.",
+      "Our ideas have consisted of a mixture of comical, creative sketches (such as Jonathan pretending to study late at night for a Physics test), along with a more professional theming towards our content as a way to appeal to a wide variety of audiences to capture the attention of many individuals.",
+      "Hopefully as a result of what we are working on, our social media presence will be much stronger than what it was at before, because looking back at our Instagram, the struggles are clearly present. ",
+      "We have been averaging around 2-4 likes on every post we make, with almost no growth compared to posts that have been made months ago. If we are going to want this project to be a success, we are going to need to bring more attention to it somehow.",
+      "If we also get that attention, we can notify viewers about potential testing windows, where we can gather a wide variety of students that can work together and put our application to good use. With this, we can finally answer the aging question of:",
+      "Can the idea of FOMO and wanting to stay engaged with other students increase general productivity?",
+    ],
+  },
+  {
+    id: "Polishing-Cohort",
+    date: "December 2026",
+    dateISO: "2026-12-26",
+    title: "Polishing Cohort and the Finishing Touches",
+    excerpt:
+      "Preparing Cohort one last time for testing",
+    body: [
+      "As of right now, Cohort is basically finished, yet there are areas where it lacks.",
+      "For example, buttons lack sound effects and hover effects, as well as the ui being unpolished.",
+      "Chat messages need popup notifications and sound effects as well.",
+      "Overall, there are still tons of things we need to consider before pushing out Cohort to the public, but right now, it is a stable prototype.",
+      "All of the aspects that need to be worked on are not essential, but would make the website look and feel better.",
+      "We are basically ready for testing, and after Christmas break when we finish sound and ui design, we will officially be in the testing phase where we will have a group of about 30 students.",
+    ],
+  },
+  {
+    id: "Going-Fully-Independent",
+    date: "December 2026",
+    dateISO: "2026-12-26",
+    title: "Going Fully Independent",
+    excerpt:
+      "Leaving behind TNJSF and looking towards the future",
+    body: [
+      "Due to us missing the deadline for the science fair due to us not meeting the school's demands, we’ve decided to go independent.",
+      "This means that from this point onwards, we will need volunteers for testing Cohort starting January 11th.",
+      "The difficult aspect of this is that we do not have approval from the school to get volunteers, so (though we will make sure that Cohort is as safe as possible) we do not have the school’s assistance to achieve that goal.",
+      "Going back to testing, we will be getting 6 groups of roughly 5, 3 groups of friends and 15 random people.",
+      "We may begin recruiting before and/or continuing into winter break.",
+      "Testing will go for an hour 4 days per week for all groups.",
+      "From the other devlog posts by Ryan and Jeremy, we are in the process of polishing Cohort and creating new content.",
+      "The new content will consist of 2 “ads” for Cohort and Project Cognify respectively. We hope you like it!",
+      "Anyways, that’s it. See you soon!",
+    ],
+  },
+  {
     id: "Going-Semi-Independent",
     date: "December 2026",
     dateISO: "2026-12-12",
